@@ -1,0 +1,31 @@
+[16160:24792:1201/091159.088:WARNING:chrome_main_delegate.cc(745)] This is Chrome version 128.0.6613.138 (not a warning)
+[16160:24792:1201/091159.135:WARNING:account_consistency_mode_manager.cc(77)] Desktop Identity Consistency cannot be enabled as no OAuth client ID and client secret have been configured.
+[30276:13988:1201/091208.938:WARNING:frame_impl.cc(430)] virtual CefFrameImpl::SendProcessMessage sent to detached frame 5-A09E56754CD0F768F6D7535389B16451 will be ignored
+[16160:29660:1201/091208.939:ERROR:cast_crl.cc(443)] CRL - Verification failed.
+[16160:29660:1201/091208.940:ERROR:cast_crl.cc(443)] CRL - Verification failed.
+[16160:29660:1201/091208.940:ERROR:cast_crl.cc(443)] CRL - Verification failed.
+[16160:29660:1201/091208.943:ERROR:cast_crl.cc(443)] CRL - Verification failed.
+[16160:29660:1201/091208.948:ERROR:cast_crl.cc(443)] CRL - Verification failed.
+[16160:29660:1201/091211.127:ERROR:cast_crl.cc(443)] CRL - Verification failed.
+[16160:29660:1201/091211.130:ERROR:cast_crl.cc(443)] CRL - Verification failed.
+[16160:29660:1201/091211.132:ERROR:cast_crl.cc(443)] CRL - Verification failed.
+[16160:29660:1201/092112.987:ERROR:cast_crl.cc(443)] CRL - Verification failed.
+[16160:24792:1201/092849.385:ERROR:device_event_log_impl.cc(196)] [09:28:49.384] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: Élément introuvable. (0x490)
+[16160:24792:1201/142316.474:ERROR:device_event_log_impl.cc(196)] [14:23:16.366] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: Élément introuvable. (0x490)
+[25960:24556:1201/142352.083:ERROR:ssl_client_socket_impl.cc(882)] handshake failed; returned -1, SSL error code 1, net_error -100
+[25960:24556:1201/142352.119:ERROR:ssl_client_socket_impl.cc(882)] handshake failed; returned -1, SSL error code 1, net_error -101
+[25960:24556:1201/142352.265:ERROR:ssl_client_socket_impl.cc(882)] handshake failed; returned -1, SSL error code 1, net_error -101
+[25960:24556:1201/142352.304:ERROR:ssl_client_socket_impl.cc(882)] handshake failed; returned -1, SSL error code 1, net_error -101
+[25960:24556:1201/142352.383:ERROR:ssl_client_socket_impl.cc(882)] handshake failed; returned -1, SSL error code 1, net_error -101
+[25960:24556:1201/142359.043:ERROR:ssl_client_socket_impl.cc(882)] handshake failed; returned -1, SSL error code 1, net_error -100
+[25960:24556:1201/142359.303:ERROR:ssl_client_socket_impl.cc(882)] handshake failed; returned -1, SSL error code 1, net_error -100
+[16160:29660:1201/142400.282:ERROR:cast_crl.cc(443)] CRL - Verification failed.
+[16160:29660:1201/142400.350:ERROR:cast_crl.cc(443)] CRL - Verification failed.
+[16160:29660:1201/142400.361:ERROR:cast_crl.cc(443)] CRL - Verification failed.
+[16160:29660:1201/142400.361:ERROR:cast_crl.cc(443)] CRL - Verification failed.
+[16160:29660:1201/142400.365:ERROR:cast_crl.cc(443)] CRL - Verification failed.
+[16160:29660:1201/142400.366:ERROR:cast_crl.cc(443)] CRL - Verification failed.
+[16160:29660:1201/142400.367:ERROR:cast_crl.cc(443)] CRL - Verification failed.
+[16160:29660:1201/142400.371:ERROR:cast_crl.cc(443)] CRL - Verification failed.
+[16160:24792:1201/142441.689:ERROR:device_event_log_impl.cc(196)] [14:24:41.544] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: Élément introuvable. (0x490)
+[16160:24792:1201/151559.394:WARNING:pref_notifier_impl.cc(41)] Pref observer for media_router.cast_allow_all_ips found at shutdown.

@@ -1,0 +1,42 @@
+2026/11/20-14:10:09.207 d40 Reusing MANIFEST D:/Mes projet/MyProject/Saved/webcache_4430\Local Storage\leveldb/MANIFEST-000001
+2026/11/20-14:10:09.209 d40 Recovering log #20
+2026/11/20-14:10:09.210 d40 Reusing old log D:/Mes projet/MyProject/Saved/webcache_4430\Local Storage\leveldb/000020.log 
+2026/11/20-14:12:11.357 568 Level-0 table #24: started
+2026/11/20-14:12:11.358 568 Level-0 table #24: 67812 bytes OK
+2026/11/20-14:12:11.359 568 Delete type=0 #20
+2026/11/20-14:16:27.833 7318 Level-0 table #26: started
+2026/11/20-14:16:27.848 7318 Level-0 table #26: 80822 bytes OK
+2026/11/20-14:16:27.867 7318 Delete type=0 #23
+2026/11/20-14:16:27.867 7318 Compacting 4@0 + 1@1 files
+2026/11/20-14:16:27.868 7318 Generated table #27@0: 4 keys, 27604 bytes
+2026/11/20-14:16:27.868 7318 Compacted 4@0 + 1@1 files => 27604 bytes
+2026/11/20-14:16:27.869 7318 compacted to: files[ 0 1 1 0 0 0 0 ]
+2026/11/20-14:16:27.870 7318 Delete type=2 #16
+2026/11/20-14:16:27.870 7318 Delete type=2 #18
+2026/11/20-14:16:27.870 7318 Delete type=2 #21
+2026/11/20-14:16:27.870 7318 Delete type=2 #24
+2026/11/20-14:16:27.870 7318 Delete type=2 #26
+2026/11/20-14:18:11.352 621c Level-0 table #29: started
+2026/11/20-14:18:11.368 621c Level-0 table #29: 89281 bytes OK
+2026/11/20-14:18:11.369 621c Delete type=0 #25
+2026/11/20-14:20:11.351 75ac Level-0 table #31: started
+2026/11/20-14:20:11.366 75ac Level-0 table #31: 64447 bytes OK
+2026/11/20-14:20:11.375 75ac Delete type=0 #28
+2026/11/20-14:22:11.351 568 Level-0 table #33: started
+2026/11/20-14:22:11.367 568 Level-0 table #33: 68159 bytes OK
+2026/11/20-14:22:11.368 568 Delete type=0 #30
+2026/11/20-14:25:22.790 5088 Level-0 table #35: started
+2026/11/20-14:25:22.806 5088 Level-0 table #35: 69923 bytes OK
+2026/11/20-14:25:22.818 5088 Delete type=0 #32
+2026/11/20-14:25:22.818 5088 Compacting 4@0 + 1@1 files
+2026/11/20-14:25:22.820 5088 Generated table #36@0: 4 keys, 35256 bytes
+2026/11/20-14:25:22.820 5088 Compacted 4@0 + 1@1 files => 35256 bytes
+2026/11/20-14:25:22.820 5088 compacted to: files[ 0 1 1 0 0 0 0 ]
+2026/11/20-14:25:22.821 5088 Delete type=2 #27
+2026/11/20-14:25:22.821 5088 Delete type=2 #29
+2026/11/20-14:25:22.821 5088 Delete type=2 #31
+2026/11/20-14:25:22.821 5088 Delete type=2 #33
+2026/11/20-14:25:22.821 5088 Delete type=2 #35
+2026/11/20-14:45:45.481 6168 Level-0 table #38: started
+2026/11/20-14:45:45.497 6168 Level-0 table #38: 71331 bytes OK
+2026/11/20-14:45:45.499 6168 Delete type=0 #34
