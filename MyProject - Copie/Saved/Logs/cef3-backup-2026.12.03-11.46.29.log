@@ -1,0 +1,22 @@
+[30240:31332:1203/122506.872:WARNING:chrome_main_delegate.cc(745)] This is Chrome version 128.0.6613.138 (not a warning)
+[30240:31332:1203/122506.953:WARNING:account_consistency_mode_manager.cc(77)] Desktop Identity Consistency cannot be enabled as no OAuth client ID and client secret have been configured.
+[39396:28924:1203/122513.329:WARNING:frame_impl.cc(430)] virtual CefFrameImpl::SendProcessMessage sent to detached frame 5-AC29F322FC161C3BC5F22AEB0B7EB790 will be ignored
+[5380:9764:1203/122514.594:WARNING:codec.cc(525)] Explicitly added H264 constrained baseline to list of supported formats.
+[5380:30784:1203/122514.618:WARNING:codec.cc(525)] Explicitly added H264 constrained baseline to list of supported formats.
+[5380:30784:1203/122514.618:WARNING:codec.cc(525)] Explicitly added H264 constrained baseline to list of supported formats.
+[5380:30784:1203/122514.622:WARNING:codec.cc(525)] Explicitly added H264 constrained baseline to list of supported formats.
+[30240:31332:1203/122515.663:WARNING:browser_info.cc(345)] Returning a speculative frame for [10,5]
+[30240:31332:1203/122515.663:WARNING:browser_info.cc(345)] Returning a speculative frame for [10,5]
+[30240:31332:1203/122515.663:WARNING:browser_info.cc(345)] Returning a speculative frame for [10,5]
+[30240:31332:1203/122515.663:WARNING:browser_info.cc(345)] Returning a speculative frame for [10,5]
+[30240:34496:1203/122517.354:WARNING:browser_info.cc(345)] Returning a speculative frame for [10,5]
+[36720:38596:1203/122518.048:WARNING:codec.cc(525)] Explicitly added H264 constrained baseline to list of supported formats.
+[36720:12428:1203/122518.089:WARNING:codec.cc(525)] Explicitly added H264 constrained baseline to list of supported formats.
+[36720:12428:1203/122518.089:WARNING:codec.cc(525)] Explicitly added H264 constrained baseline to list of supported formats.
+[36720:12428:1203/122518.089:WARNING:codec.cc(525)] Explicitly added H264 constrained baseline to list of supported formats.
+[36720:38596:1203/122519.473:WARNING:codec.cc(525)] Explicitly added H264 constrained baseline to list of supported formats.
+[28444:34356:1203/122520.479:ERROR:ssl_client_socket_impl.cc(882)] handshake failed; returned -1, SSL error code 1, net_error -107
+[28444:34356:1203/122520.568:ERROR:ssl_client_socket_impl.cc(882)] handshake failed; returned -1, SSL error code 1, net_error -107
+[28444:34356:1203/122533.733:ERROR:ssl_client_socket_impl.cc(882)] handshake failed; returned -1, SSL error code 1, net_error -100
+[28444:34356:1203/122543.207:ERROR:ssl_client_socket_impl.cc(882)] handshake failed; returned -1, SSL error code 1, net_error -100
+[30240:31332:1203/124629.079:WARNING:pref_notifier_impl.cc(41)] Pref observer for media_router.cast_allow_all_ips found at shutdown.
