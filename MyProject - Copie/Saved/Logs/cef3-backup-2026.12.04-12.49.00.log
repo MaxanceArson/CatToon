@@ -1,0 +1,11 @@
+[32288:28152:1204/123745.618:WARNING:chrome_main_delegate.cc(745)] This is Chrome version 128.0.6613.138 (not a warning)
+[32288:28152:1204/123745.694:WARNING:account_consistency_mode_manager.cc(77)] Desktop Identity Consistency cannot be enabled as no OAuth client ID and client secret have been configured.
+[16744:21100:1204/123750.627:WARNING:frame_impl.cc(430)] virtual CefFrameImpl::SendProcessMessage sent to detached frame 5-F4A7D300E4B66B1E9E4DCD1895F98895 will be ignored
+[3548:13928:1204/123758.715:ERROR:ssl_client_socket_impl.cc(882)] handshake failed; returned -1, SSL error code 1, net_error -100
+[3548:13928:1204/123758.753:ERROR:ssl_client_socket_impl.cc(882)] handshake failed; returned -1, SSL error code 1, net_error -107
+[3548:13928:1204/123811.606:ERROR:ssl_client_socket_impl.cc(882)] handshake failed; returned -1, SSL error code 1, net_error -100
+[3548:13928:1204/123821.841:ERROR:ssl_client_socket_impl.cc(882)] handshake failed; returned -1, SSL error code 1, net_error -100
+[32288:28152:1204/124209.150:ERROR:device_event_log_impl.cc(196)] [12:42:09.130] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: Élément introuvable. (0x490)
+[32288:28152:1204/124209.175:ERROR:device_event_log_impl.cc(196)] [12:42:09.161] USB: usb_service_win.cc:308 SetupDiEnumDeviceInterfaces: Aucune donnée n’est disponible. (0x103)
+[32288:28152:1204/124209.208:ERROR:device_event_log_impl.cc(196)] [12:42:09.201] USB: usb_service_win.cc:308 SetupDiEnumDeviceInterfaces: Aucune donnée n’est disponible. (0x103)
+[32288:28152:1204/134900.677:WARNING:pref_notifier_impl.cc(41)] Pref observer for media_router.cast_allow_all_ips found at shutdown.
